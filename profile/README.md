@@ -14,9 +14,17 @@ Extensión para Chrome y gestor de reseñas para Mentores de Steam: crear, impor
 - [Guía de uso](https://robertsandov4l.github.io/curatorfix-elcastaval/)
 - [Repositorio](https://github.com/RobertSandov4l/curatorfix-elcastaval)
 
-### Bot de ofertas de Steam
+### Noxaluna Bot
 
-Bot que avisa de ofertas, juegos gratis y eventos de Steam para la comunidad. Publica en los hilos de Juego Hispano en Discord.
+Avisos de Steam para la comunidad: ofertas, juegos gratis, eventos y estado de los servicios, publicados en los hilos de Juego Hispano en Discord.
+
+- [Repositorio](https://github.com/Noxaluna/noxaluna-bot)
+
+### Noxaluna Feed
+
+Feed de reseñas del Mentor y publicador RSS para Discord.
+
+- [Repositorio](https://github.com/Noxaluna/noxaluna-feed)
 
 ## Enlaces
 
